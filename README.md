@@ -6,6 +6,16 @@ Gurme Alaşehirden’in yöresel ürün mağazası (demo).
 
 Site şu an **demo satın alma** modundadır: ziyaretçi hesap açar veya misafir olarak devam eder, sepetten “Siparişi tamamla” ile `odeme.html` sayfasına geçer, teslimat ve ödeme bilgilerini girer, sipariş numaralı onay alır ve siparişlerini “Hesabım” bölümünde görür. Hesaplar, adresler ve siparişler yalnızca ziyaretçinin tarayıcısında (localStorage) saklanır; hiçbir veri sunucuya gitmez, gerçek ödeme alınmaz, kart numarası kaydedilmez (yalnızca son 4 hane).
 
+<p align="center">
+  <img src="docs/screenshots/demo.gif" width="700" alt="Gurme Alaşehirden: vitrin, hikâyeler ve demo ödeme sayfası">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/ana-sayfa.jpg" width="280" alt="Ana sayfa vitrini">
+  <img src="docs/screenshots/hikayeler.jpg" width="280" alt="Hikâyeler sayfası">
+  <img src="docs/screenshots/odeme.jpg" width="280" alt="Demo ödeme sayfası">
+</p>
+
 ## Sayfalar
 
 | Dosya | İçerik |
